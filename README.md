@@ -1,87 +1,112 @@
-# Adult Census Income Dataset – Data Cleaning Project
+# Adult Census Income Data Analysis
 
-## 1. Project Overview
+## Project Overview
 
-This project focuses on cleaning and validating the UCI Adult Census Income Dataset using Python and Pandas in Google Colab.
+This project explores the UCI Adult Census Income Dataset through two stages of data analysis: Data Cleaning and Preparation, followed by Exploratory Data Analysis (EDA).
 
-The objective was to identify and address data quality issues, including missing values, duplicate records, inconsistent categorical values, and potential numerical errors.
+The objective is to prepare a reliable dataset, investigate income distribution, identify patterns and relationships between variables, and communicate meaningful findings using Python.
 
-## 2. Dataset Information
+## Dataset
 
-- **Dataset:** Adult Census Income Dataset
-- **Source:** UCI Machine Learning Repository
-- **Original Records:** 32,561
-- **Columns:** 15
-- **Dataset Format:** CSV
+- **Source:** [UCI Adult Census Income Dataset](https://archive.ics.uci.edu/dataset/2/adult)
+- **Original records:** 32,561
+- **Final cleaned records:** 32,537
+- **Total columns:** 15
+- **Target variable:** Income
 
-## 3. Tools Used
+The dataset contains demographic and employment information, including age, education, occupation, working hours, capital gains, capital losses, and income category.
+
+## Tools and Technologies
 
 - Python
 - Pandas
 - NumPy
+- Matplotlib
+- Seaborn
 - Google Colab
+- GitHub
 
-## 4. Data Quality Issues Identified
+## Task 1: Data Cleaning and Preparation
 
-### Missing Values
+The first stage focused on improving the quality and consistency of the dataset.
 
-Missing values were found in three columns:
+### Activities Performed
 
-| Column | Missing Values |
-|---|---:|
-| workclass | 1,836 |
-| occupation | 1,843 |
-| native_country | 583 |
+- Inspected the dataset structure and data types.
+- Identified and handled missing values in categorical columns.
+- Removed 24 duplicate records.
+- Checked categorical values for consistency.
+- Validated numerical columns and data types.
+- Exported the cleaned dataset as a CSV file.
 
-### Duplicate Records
+### Task 1 Results
 
-A total of 24 duplicate records were identified.
+- Original dataset: 32,561 rows.
+- Final dataset: 32,537 rows and 15 columns.
+- Missing values after cleaning: 0.
+- Duplicate records after cleaning: 0.
 
-### Categorical Values
+## Task 2: Exploratory Data Analysis (EDA)
 
-Categorical columns were checked for leading and trailing spaces, inconsistent capitalization, and unusual labels.
+The second stage focused on exploring the cleaned dataset to identify patterns, trends, relationships, and unusual values.
 
-No extra spaces or capitalization inconsistencies were found. Three unusual country labels were investigated and retained because they appeared in the original source dataset.
+### Analysis Performed
 
-### Data Types
+1. Descriptive statistical analysis.
+2. Income distribution analysis.
+3. Age distribution analysis.
+4. Education level and income analysis.
+5. Working hours and income analysis.
+6. Occupation and income analysis.
+7. Capital gains and capital losses analysis.
+8. Investigation of extreme capital gain and loss values.
 
-All numerical and categorical columns had appropriate data types. No corrections were necessary.
+### Key Findings
 
-### Numerical Validation
+**1. Income Distribution**
 
-Numerical columns were checked for values outside expected ranges. No invalid values were identified.
+Approximately 75.91% of individuals earn at or below $50K, while 24.09% earn above $50K.
 
-## 5. Cleaning Operations Performed
+**2. Age Distribution**
 
-1. Removed 24 duplicate records.
-2. Replaced missing values in `workclass`, `occupation`, and `native_country` with `Unknown`.
-3. Preserved unusual source category labels rather than making unsupported changes.
-4. Validated numerical ranges and categorical values.
-5. Confirmed that all columns retained appropriate data types.
+The 26–35 age group has the highest representation in the dataset, followed by the 36–45 age group.
 
-## 6. Final Dataset Validation
+**3. Education and Income**
 
-| Description | Result |
-|---|---:|
-| Final Records | 32,537 |
-| Total Columns | 15 |
-| Remaining Missing Values | 0 |
-| Remaining Duplicate Records | 0 |
+Individuals with Doctorate qualifications recorded the highest proportion earning above $50K at 74.09%, followed by Professional school qualifications at 73.44%.
 
-## 7. Output
+**4. Working Hours and Income**
 
-The cleaned dataset was exported as:
+Individuals earning above $50K work an average of 45.47 hours per week, compared with 38.84 hours for those earning at or below $50K.
 
-`adult_cleaned.csv`
+**5. Occupation and Income**
 
-## 8. Dataset Source
+Executive-managerial occupations recorded the highest proportion earning above $50K at 48.41%, followed by professional-specialty occupations at 44.92%.
 
-UCI Machine Learning Repository:
+**6. Capital Gains and Losses**
 
-https://archive.ics.uci.edu/dataset/2/adult
+About 91.66% of individuals have zero recorded capital gain, while 95.33% have zero recorded capital loss.
 
-## 9. Conclusion
+These findings show patterns and associations within the dataset; they do not establish cause-and-effect relationships.
 
-The dataset was successfully cleaned and validated using Python and Pandas. Duplicate records were removed, missing categorical values were handled, and numerical and categorical data were examined for potential inconsistencies.
+## Project Files
 
-The final dataset contains 32,537 records and 15 columns, with no remaining missing values or duplicate records.
+| File | Description |
+|---|---|
+| `Task_1_Data_Cleaning_Project.ipynb` | Data cleaning and preparation notebook |
+| `Adult_Census_Income_EDA.ipynb` | Exploratory data analysis notebook |
+| `adult_cleaned.csv` | Cleaned dataset |
+| `README.md` | Project documentation |
+
+## Conclusion
+
+This project provided practical experience in preparing, validating, exploring, and interpreting real-world data using Python.
+
+The analysis revealed useful patterns in income distribution and its relationship with education, age, occupation, working hours, and capital gains and losses.
+
+It also demonstrated the importance of data quality and exploratory analysis in generating meaningful insights.
+
+---
+
+**Project Category:** Data Analytics  
+**Status:** Task 1 and Task 2 Completed
