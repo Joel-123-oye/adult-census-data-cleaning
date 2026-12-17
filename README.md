@@ -88,7 +88,24 @@ Executive-managerial occupations recorded the highest proportion earning above $
 About 91.66% of individuals have zero recorded capital gain, while 95.33% have zero recorded capital loss.
 
 These findings show patterns and associations within the dataset; they do not establish cause-and-effect relationships.
+## Task 3: Interactive Dashboard Development
 
+The third stage focused on presenting the findings from the analysis through an interactive dashboard built with Microsoft Excel.
+
+### Activities Performed
+
+- Created KPI cards to highlight key metrics.
+- Built PivotTables and PivotCharts.
+- Visualized income distribution, age, education, occupation, and working hours.
+- Added interactive slicers for income, education, occupation, and age.
+- Organized the visualizations into a single dashboard.
+
+### Tools Used
+
+- Microsoft Excel
+- PivotTables
+- PivotCharts
+- Slicers
 ## Project Files
 
 | File | Description |
@@ -96,6 +113,7 @@ These findings show patterns and associations within the dataset; they do not es
 | `Task_1_Data_Cleaning_Project.ipynb` | Data cleaning and preparation notebook |
 | `Adult_Census_Income_EDA.ipynb` | Exploratory data analysis notebook |
 | `adult_cleaned.csv` | Cleaned dataset |
+| `Adult_Census_Income_Dashboard.xlsx` | Interactive Excel dashboard |
 | `README.md` | Project documentation |
 
 ## Conclusion
@@ -109,4 +127,4 @@ It also demonstrated the importance of data quality and exploratory analysis in 
 ---
 
 **Project Category:** Data Analytics  
-**Status:** Task 1 and Task 2 Completed
+**Status:** Task 1, Task 2, and Task 3 Completed
